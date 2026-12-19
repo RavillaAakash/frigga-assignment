@@ -1,0 +1,24 @@
+# OS / Windows files
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Office / Excel temporary lock files
+~$*.xlsx
+~$*.docx
+
+# Secrets and local environment files (never commit!)
+.env
+.env.*
+*.key
+*.pem
+*.token
+secrets.*
+
+# Editor / local workspace settings
+.vscode/
+.idea/
+
+# Logs and temporary artifacts
+*.log
+*.tmp
